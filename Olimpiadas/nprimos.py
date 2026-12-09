@@ -44,3 +44,4 @@ lista = []
 
 entrada(t)
 execute(t)
+#Niggers
