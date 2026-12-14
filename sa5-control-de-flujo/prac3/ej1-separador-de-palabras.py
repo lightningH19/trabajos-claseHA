@@ -1,3 +1,8 @@
-frase = input("Introduzca una frase")
+frase = input("Introduzca una frase: ")
 
-hfesjeikds
+for i in range(len(frase)):
+    if frase[i] != " ":
+        print(frase[i], end="")
+    else:
+        print()
+print()
