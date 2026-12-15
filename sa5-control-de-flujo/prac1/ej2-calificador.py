@@ -2,12 +2,12 @@ nota = float(input("Escriba la nota del alumno: "))
 print("las notas se redondean.")
 
 if nota < 5:
-    print(f"Ha sacado un {round(nota, 0)}, insuficiente.")
-elif round(nota, 0) == 5:
-    print(f"Ha sacado un {round(nota, 0)}, suficiente.")
-elif round(nota, 0) == 6:
-    print(f"Ha sacado un {round(nota, 0)}, bien.")
-elif 6 < round(nota, 0) < 9:
-    print(f"Ha sacado un {round(nota, 0)}, notable.")
+    print(f"Ha sacado un {nota}, insuficiente.")
+elif nota < 6:
+    print(f"Ha sacado un {nota}, suficiente.")
+elif nota < 7:
+    print(f"Ha sacado un {nota}, bien.")
+elif nota < 9:
+    print(f"Ha sacado un {nota}, notable.")
 else:
-    print(f"Ha sacado un {round(nota, 0)}, sobresaliente.")
+    print(f"Ha sacado un {nota}, sobresaliente.")
